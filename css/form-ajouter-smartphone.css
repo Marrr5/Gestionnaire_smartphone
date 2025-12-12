@@ -1,0 +1,124 @@
+body { 
+
+    background: url('../images/img10.png') no-repeat center center;
+
+    /* Ajuste l’image pour qu’elle couvre toute la surface sans déformation, quitte à la couper */   
+    background-size: cover;
+    background-position: center 100px; /* Décale l’image de 100px vers le bas */
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    font-size: 18px;
+    display: flex;          /* Active Flexbox pour aligner facilement le contenu */
+    flex-direction: column;
+    justify-content: center;/* Centre le contenu horizontalement */
+    align-items: center;    /* Centre le contenu verticalement */
+    text-align: center;     /* Centre les textes à l’intérieur des éléments */
+    min-height: 100vh;      /* Force le body à occuper au moins 100% de la hauteur visible du navigateur */  
+    height: auto;             /* Fait en sorte que le body prenne 100% de la hauteur */    
+}
+
+/*o titre de la page centré et en Arial ou Helvetica, avec des caractères de 14 pixels*/ 
+h1{
+    padding-top: 8vw;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Header et navbar */
+header {
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    color: white;
+}
+input[type="text"],
+input[type="number"],
+input[type="file"],
+select,
+textarea {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #302f2f;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #272626;
+    font-size: 1rem;
+}
+nav {
+    background-color: #333;
+    border-radius: 0 0 1.875rem 1.875rem; /* 0 0 30px 30px*/
+    width: 85%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    margin-left: 9.375rem; /* 150px */
+}
+
+/* espace entre les éléments de la liste */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25rem; /* 20px */
+}
+nav ul li a {
+    border: 0.125rem solid #ffffff; /* 2px */
+    border-radius: 0.75rem; /* 12px */
+    padding: 0.25rem 0.5rem; /* 4px 8px */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover, a#end:hover {
+    color: #ff5fb7;
+    padding: 0.3125rem 0.75rem; /* 5px 12px */
+    font-size: 1.1875rem; /* 19px */
+    background-color: white;
+    border-color: palevioletred;
+}
+img[alt="logo"]{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 150px;
+}
+#pub{
+    margin-top: 120px;
+    width:500px;
+    z-index: 1001;
+}
+form {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    max-width: 500px;
+}
+div input[type="radio"] {
+    display: inline-block;
+}
+form input[type="submit"] {
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background: #da9fba;
+}
+footer{
+    background-color: #fff;
+    margin-bottom: 0;
+}
+
+.info-message {
+    background-color: #ffeef4;
+    border: 1px solid #f9c9d3;
+    padding: 8px 12px;
+    border-radius: 8px;
+    position: absolute;
+    top: 45rem;
+    left: 70rem;
+    color: #a15773;
+    font-size: 0.95em;
+    max-width: 200px;
+}

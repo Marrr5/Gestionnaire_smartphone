@@ -1,0 +1,111 @@
+body {
+    background: url('../images/img3.png') no-repeat center center;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.125rem; /* 18px = 1.125rem */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+h1 {
+    padding-top: 1.25rem; /* 20px */
+    text-align: center;
+}
+form {
+    background: #fff;
+    margin: 5.625rem auto 1.25rem auto; /* 90px 500px 20px 520px*/
+    padding-bottom: 0.625rem; /* 10px */
+    width: 12.5rem; /* 200px */
+}
+
+form input[type="submit"] {
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 0.3125rem; /* 5px */
+    padding: 0.5rem 0.9375rem; /* 8px 15px */
+    cursor: pointer;
+}
+
+.radio_groupe {
+    padding-top: 0.625rem; /* 10px */
+    display: flex;
+    flex-direction: column;
+}
+
+form input[type="submit"]:hover {
+    background: #da9fba;
+}
+
+footer {
+    background-color: white;
+    margin: 0;
+}
+
+div > p {
+    background: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.25rem; /* 20px */
+    font-weight: bold;
+    color: black;
+}
+
+div#panneau {
+    background: #fff;
+    margin: 11.25rem auto 4.375rem auto; /* 180px 500px 70px 520px*/
+    padding-bottom: 0.625rem; /* 10px */
+    color: black;
+    width: 12.5rem; /* 200px */
+}
+
+a#end {
+    background-color: #333;
+}
+img[alt="logo"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 9.375rem; /* 150px */
+}
+#pub {
+    margin-top: 7.5rem; /* 120px */
+    width: 21.875rem; /* 350px */
+}
+nav {
+    background-color: #333;
+    border-radius: 0 0 1.875rem 1.875rem; /* 0 0 30px 30px*/
+    width: 85%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    margin-left: 9.375rem; /* 150px */
+}
+
+/* espace entre les éléments de la liste */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25rem; /* 20px */
+}
+
+nav ul li a, a#end {
+    border: 0.125rem solid #ffffff; /* 2px */
+    border-radius: 0.75rem; /* 12px */
+    padding: 0.25rem 0.5rem; /* 4px 8px */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover, a#end:hover {
+    color: #ff5fb7;
+    padding: 0.3125rem 0.75rem; /* 5px 12px */
+    font-size: 1.1875rem; /* 19px */
+    background-color: white;
+    border-color: palevioletred;
+}
+
